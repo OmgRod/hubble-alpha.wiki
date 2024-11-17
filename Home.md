@@ -33,7 +33,7 @@ To get started with Hubble, follow these steps:
    ```
 
 2. **Set up the Development Environment**:
-Follow the instructions in the [setup guide](https://github.com/OmgRod/hubble/wiki/setup.md) to configure your environment.
+Follow the instructions in the [setup guide](https://github.com/OmgRod/hubble/wiki/Setup-Guide) to configure your environment.
 
 3. **Run the Application**:
 Once your environment is set up, you can start running the application locally using the following command:
@@ -92,4 +92,5 @@ If you have any questions or need assistance, feel free to reach out to us:
 - Community Discussions
 - Open an Issue
 - Contact Maintainers
+
 Thank you for being part of the Hubble project. We look forward to your contributions!
